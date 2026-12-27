@@ -2,7 +2,7 @@
 
 **Name:** RAZAK RAKIB
 **Student ID:** 22491036
-**Repository:** https://github.com/YOUR_USERNAME/dcit201-assignment1-java-YOUR_ID
+**Repository:** https://github.com/G-00-RR/dcit201-assignment1-java-YOUR_ID
 
 Requires JDK 16 or newer. Run each question from inside its own folder.
 
