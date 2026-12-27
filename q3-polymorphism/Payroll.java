@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Student ID: YOUR_ID | Question 3
+// Name: YRAZAK RAKIB | Student ID: 22491036 | Question 3
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0;
