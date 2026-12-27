@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Student ID: YOUR_ID | Question 3
+// Name: RAZAK RAKIB | Student ID: 22491036 | Question 3
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {
