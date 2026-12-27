@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Student ID: YOUR_ID | Question 4
+// Name: RAZAK RAKIB | Student ID: 22491036| Question 4
 public abstract class Notification {
     private final String recipient;
     private final String message;
