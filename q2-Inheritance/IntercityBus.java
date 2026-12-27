@@ -1,4 +1,4 @@
-// Name: YOUR NAME | Student ID: YOUR_ID | Question 2
+// Name: RAZAK RAKIB | Student ID: 22491036 | Question 2
 public class IntercityBus extends Vehicle {
     private final String company;
 
